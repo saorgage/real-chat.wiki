@@ -4,6 +4,10 @@ A chat sidebar for Obsidian that works with **any OpenAI-compatible API** — De
 
 > Real Chat is free and MIT-licensed. Source: [saorgage/real-chat](https://github.com/saorgage/real-chat).
 
+## New in 1.1.0
+
+**The vision model now runs the full tool loop — see *and* act on an image in one turn.** When your chat model can't see an attached image (e.g. DeepSeek), the turn routes through your configured vision provider (Gemini, etc.) *with the complete tool set*. So "save this screenshot and tell me what it says" saves the real picture into your vault (via the new `save_attached_image` tool) **and** reads it back — in a single message. Attached images are now **sticky** too, so follow-up questions keep reaching the vision model. See **[Vision & Images](Vision-and-Images)**. Full history: [Changelog](https://github.com/saorgage/real-chat/blob/main/CHANGELOG.md).
+
 ## Start here
 
 - **[Setup](Setup)** — install, pick a provider, paste your key.
