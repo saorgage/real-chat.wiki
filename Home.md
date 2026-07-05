@@ -4,9 +4,11 @@ A chat sidebar for Obsidian that works with **any OpenAI-compatible API** — De
 
 > Real Chat is free and MIT-licensed. Source: [saorgage/real-chat](https://github.com/saorgage/real-chat).
 
-## New in 1.1.0
+## New in 1.1.3
 
-**The vision model now runs the full tool loop — see *and* act on an image in one turn.** When your chat model can't see an attached image (e.g. DeepSeek), the turn routes through your configured vision provider (Gemini, etc.) *with the complete tool set*. So "save this screenshot and tell me what it says" saves the real picture into your vault (via the new `save_attached_image` tool) **and** reads it back — in a single message. Attached images are now **sticky** too, so follow-up questions keep reaching the vision model. See **[Vision & Images](Vision-and-Images)**. Full history: [Changelog](https://github.com/saorgage/real-chat/blob/main/CHANGELOG.md).
+**The vision model now runs the full tool loop — see *and* act on an image in one turn.** When your chat model can't see an attached image (e.g. DeepSeek), the turn routes through your configured vision provider (Gemini, etc.) *with the complete tool set*. So "save this screenshot and tell me what it says" saves the real picture into your vault (via the new `save_attached_image` tool) **and** reads it back — in a single message. Attached images are now **sticky** too, so follow-up questions keep reaching the vision model. See **[Vision & Images](Vision-and-Images)**.
+
+**Recent fixes (1.1.1–1.1.3):** Corrupted clipboard data, damaged notes, or truncated emoji can no longer cause "400 — Invalid character" errors — every outgoing message is now sanitised (lone surrogates, C0/C1 control characters, and Unicode noncharacters are stripped at the API boundary). The confirmation dialog for file changes no longer dismisses quietly on a near-miss click — only the explicit buttons or Escape decide. Full history: [Changelog](https://github.com/saorgage/real-chat/blob/main/CHANGELOG.md).
 
 ## Start here
 
