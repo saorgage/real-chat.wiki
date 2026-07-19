@@ -1,14 +1,8 @@
 # Real Chat
 
-A chat sidebar for Obsidian that works with **any OpenAI-compatible API** — DeepSeek, OpenRouter (300+ models including Claude, GPT and Gemini), or your own endpoint. Bring your own key. It reads and edits your notes, searches your vault, browses the web, and works with images — all from a conversation in the sidebar.
+A chat sidebar for Obsidian that works with **any OpenAI-compatible API** — DeepSeek, Mistral, OpenRouter (300+ models including Claude, GPT and Gemini), or your own endpoint. Bring your own key. It reads and edits your notes, searches your vault, browses the web, and works with images — all from a conversation in the sidebar.
 
 > Real Chat is free and MIT-licensed. Source: [saorgage/real-chat](https://github.com/saorgage/real-chat).
-
-## New in 1.1.3
-
-**The vision model now runs the full tool loop — see *and* act on an image in one turn.** When your chat model can't see an attached image (e.g. DeepSeek), the turn routes through your configured vision provider (Gemini, etc.) *with the complete tool set*. So "save this screenshot and tell me what it says" saves the real picture into your vault (via the new `save_attached_image` tool) **and** reads it back — in a single message. Attached images are now **sticky** too, so follow-up questions keep reaching the vision model. See **[Vision & Images](Vision-and-Images)**.
-
-**Recent fixes (1.1.1–1.1.3):** Corrupted clipboard data, damaged notes, or truncated emoji can no longer cause "400 — Invalid character" errors — every outgoing message is now sanitised (lone surrogates, C0/C1 control characters, and Unicode noncharacters are stripped at the API boundary). The confirmation dialog for file changes no longer dismisses quietly on a near-miss click — only the explicit buttons or Escape decide. Full history: [Changelog](https://github.com/saorgage/real-chat/blob/main/CHANGELOG.md).
 
 ## Start here
 
@@ -17,11 +11,12 @@ A chat sidebar for Obsidian that works with **any OpenAI-compatible API** — De
 - **[Vision & Images](Vision-and-Images)** — paste a picture and have the model see *and* act on it.
 - **[Tools & Vault Actions](Tools-and-Vault-Actions)** — what it can do to your notes, plus web access.
 - **[Memory & Triggers](Memory-and-Triggers)** — persistent memory and custom commands.
+- **[Planned Features](Planned-Features)** — upcoming improvements and additions.
 
 ## What it does
 
 - **Five chat sessions**, each with its own history, draft, model and settings. Histories persist across restarts; archive and reload past chats; export a chat to a note.
-- **Any OpenAI-compatible provider** — DeepSeek direct (cache-aware pricing) or OpenRouter (live model list, per-model pricing, favourites). Per-session model selection.
+- **Any OpenAI-compatible provider** — DeepSeek direct (cache-aware pricing), Mistral (Mistral Large, Small, Pixtral, Codestral), or OpenRouter (live model list, per-model pricing, favourites). Per-session model selection.
 - **Acts in your vault** — create, edit, append, rename, delete and find/replace notes; frontmatter and tag editing; backlinks, orphans and broken-link finders; word count and vault stats. File changes prompt for confirmation (or enable YOLO mode to skip).
 - **Ranked vault search** — a 🔍 search box (toolbar button or hotkey-able command) for instant, token-free results; or ask in chat for synonym-expanded, reasoned search.
 - **Web access** (optional) — web search, fetch a page, download a file into your vault.
